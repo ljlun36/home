@@ -6,6 +6,12 @@
 
 ## Publications and preprints
 
+-\[20] Density of shapes of periodic tori in arbitrary rank 🔗 [[arXiv]](https://arxiv.org/abs/2611.39831) , with Nguyen-Thi Dang and Nihar Gargava, arXiv:2611.39831
+
+
+-\[19] Periodicity of weak tilings of integers 🔗 [[arXiv]](https://arxiv.org/abs/2611.35390) , with Ruxi Shi, arXiv:2611.35390
+
+
 -\[18] Dimension of affine iterated function systems on on Rd 🔗 [[arXiv]](https://arxiv.org/abs/2610.15485) , with Wenyu Pan and Zhiyuan Zhang, arXiv:2610.15485
 
 
